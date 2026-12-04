@@ -1,76 +1,58 @@
-# Tanishq Verma | Developer Portfolio
+# Tanishq Verma — Developer Portfolio
 
-## B.Tech CSE – Cybersecurity
+> B.Tech CSE (Cybersecurity) Student | K.R. Mangalam University | Batch 2026–2030
 
-Welcome to my Developer Portfolio. I am a Computer Science and Engineering student specializing in Cybersecurity, interested in ethical hacking, web application security, bug bounty hunting, and software development.
+---
 
 ## About Me
 
-- B.Tech CSE – Cybersecurity student
-- Interested in Ethical Hacking and Bug Bounty Hunting
-- Learning Web Application Penetration Testing
-- Exploring Linux systems and command-line tools
-- Interested in identifying and understanding web vulnerabilities
-- Continuously improving programming and development skills
+I am a Computer Science and Engineering student specialising in Cybersecurity at K.R. Mangalam University.
 
-## Technical Skills
+I am developing my technical knowledge through academic projects, practical exercises, and independent learning. My interests include cybersecurity, ethical hacking, Linux, and web application security.
 
-### Cybersecurity
-- Burp Suite
-- Nmap
-- HackerOne
-- Web Vulnerability Assessment (Learning)
+## Repository Index
 
-### Programming and Development
-- HTML
-- CSS
-- JavaScript
-- Python (Learning)
-- Bash Scripting
+| Repository | Description | Technologies | Status |
+|---|---|---|---|
+| [CSE103 Lab](https://github.com/tanishqs55/cse103-lab-LAB3) | Git/GitHub workflows, documentation and API exercises | Git, Linux, Python, Bash | Active |
+| [Developer Portfolio](https://github.com/tanishqs55/developer-portfolio) | Central portfolio and learning documentation | Markdown, Linux | Active |
 
-### Tools and Technologies
-- Kali Linux
-- Git and GitHub
-- VS Code
-- Postman
-- Linux Terminal
-- REST APIs
-- JSON
-- Markdown
+## Existing Project Directories
+
+| Directory | Description |
+|---|---|
+| API | API-related practical work |
+| Linux | Linux learning and exercises |
+| Portfolio | Personal portfolio work |
+| Screenshots | Project screenshots |
+| ShellScripts | Shell scripting exercises |
+
+## Current Skills
+
+- **Cybersecurity:** Learning ethical hacking and web application security fundamentals
+- **Operating Systems:** Kali Linux and Linux command line
+- **Security Tools:** Nmap, Burp Suite
+- **Version Control:** Git and GitHub
+- **Programming:** Python fundamentals
 
 ## Areas of Interest
 
 - Ethical Hacking
 - Bug Bounty Hunting
 - Web Application Security
-- Penetration Testing
-- Network Security
-- Linux System Administration
-- Web Development
+- Vulnerability Assessment and Penetration Testing
+- Offensive Security
 
-## Learning Goals
+## Learning Roadmap
 
-- Improve programming and scripting skills
-- Develop practical Bash automation scripts
-- Understand REST APIs and JSON
-- Strengthen Git and GitHub workflow
-- Learn web application vulnerability assessment
-- Build practical cybersecurity projects
+See [LEARNING_ROADMAP.md](./LEARNING_ROADMAP.md) for my planned six-semester learning journey.
 
-## Education
+## Progress Tracker
 
-**Bachelor of Technology (B.Tech)**
+See [PROGRESS.md](./PROGRESS.md) for my projects, practical exercises, and learning progress.
 
-Computer Science and Engineering – Cybersecurity
+## Connect
 
-## GitHub
-
-GitHub Profile: https://github.com/tanishqs55
-
-## Career Objective
-
-To develop strong technical expertise in cybersecurity and become a skilled security professional through continuous learning, practical projects, and hands-on experience.
-
----
-
-*Learning continuously. Building practically. Securing digitally.*
+- GitHub: [tanishqs55](https://github.com/tanishqs55)
+- LinkedIn: [Tanishq Verma](https://www.linkedin.com/in/tanishq-soni-a84a6b399)
+- Email: tanishqverma2611@gmail.com
